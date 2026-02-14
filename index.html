@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Valentina 💖</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Montserrat&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+<body>
+<!-- ☰ Botón menú -->
+<button id="menu-btn" class="menu-btn">
+  ☰
+</button>
+
+<!-- 🌙 Overlay -->
+<div id="overlay" class="overlay"></div>
+
+<!-- 💌 Sidebar -->
+<div id="sidebar" class="sidebar">
+  <h3>Para ti 💖</h3>
+
+  <button class="secret-link" data-page="carta.html">
+    Carta solo para ti
+  </button>
+
+  <button class="secret-link" data-page="100razones.html">
+    100 razones por las que te amo
+  </button>
+
+  <div class="password-box" id="password-box">
+    <input type="password" id="password-input" placeholder="Ingresa la contraseña">
+    <button id="unlock-btn">Entrar</button>
+    <p id="password-error"></p>
+  </div>
+  <div class="sidebar-particles"></div>
+</div>
+
+<div class="stars"></div>
+<div class="petals"></div>
+<div class="light-particles"></div>
+
+  <section class="hero">
+  <span class="koi">koi no yokan</span>
+        <h1>Valentina</h1>
+        <p>Mi lugar favorito en el mundo 💖</p>
+        <p id="counter"></p>
+    </section>
+
+<section id="meaning" class="meaning">
+  <p id="meaning-text">
+    <strong>Koi no Yokan</strong> no es amor a primera vista.
+    Es la certeza de que, con el tiempo,
+    el amor inevitablemente llegará.
+  </p>
+</section>
+
+<section class="letter">
+  <h2>Para ti, Valentina</h2>
+  <p id="typewriter"></p>
+</section>
+
+<section class="secret">
+  <h2>Carta secreta</h2>
+
+  <input type="password" id="password" placeholder="Ingresa la contraseña">
+  <button onclick="unlock()">Abrir</button>
+
+  <p id="secret-text" class="secret-hidden"></p>
+</section>
+
+<section class="about">
+  <h2>Sobre ella</h2>
+
+  <p>
+    <span class="highlight">Valentina</span> es la mejor chica que puede existir. Es súper graciosa, y como su humor y el mío conectan tan bien, nuestros momentos juntos nunca son aburridos. No importa lo que estemos haciendo, <span class="highlight">con ella cualquier momento se vuelve divertido e inolvidable.</span>💘😻
+  </p>
+
+  <p>
+    Es una chica que <span class="highlight">tiene el arte en las manos.</span> Le gusta pintar y, sinceramente, soy su fan número uno. Estoy totalmente convencido de que <span class="highlight">toda ella es una obra de arte🖌️🎨✨,</span> incluso cuando no se da cuenta.
+  </p>
+
+  <p>
+    Para los que le tienen envidia o, por alguna razón, han tenido malos comportamientos con ella, la verdad es que no los comprendo. No entiendo cómo pueden desperdiciar la oportunidad de conocer a una persona tan <span class="highlight">maravillosa</span> como ella.💗💗
+  </p>
+
+  <p>
+    Me da mucha risa lo ocurrente que es Vale. Creo que esa es una de las muchas razones por las que conectamos tan bien. Amo demasiado poder ver ese lado suyo, porque sé que no todo el mundo tiene (ni tendrá) el privilegio de conocerlo.🫂💖
+  </p>
+
+  <p>
+    Vale también es muuuy distraída, así que si la ven en las nubes mientras le hablan de algo, no piensen que no le importa lo que le estén diciendo. Es simplemente que ella es así. Tiene su propio mundo y, en ocasiones, puede perderse en él… y eso también es parte de lo que la hace tan <span class="highlight">especial.</span>👸♥️
+  </p>
+
+  <p>
+    Hay demasiadas cosas por contar sobre <span class="highlight">Valentina,</span> y hay algunas que incluso prefiero quedármelas solo para mí, porque sé que nadie se dará el tiempo del mundo para conocerla tan profundamente como yo.✨
+  </p>
+
+  <p class="about-quote">
+    Valentina es como el mar, inquieta pero hermosa.🌊💞<br>
+    Valentina es como cada atardecer de verano, porque si te concentras solo en ella, verás a esa chica a la que no querrás perder jamás de vista.☀️<br><br>
+    Pero, sobre todo, <span class="highlight">Valentina💗</span> es mi sueño, porque en cada momento a su lado siento tanta tranquilidad que dentro de mí pienso que estoy soñando.  
+    Y es aún más hermoso saber que ella no es solo un sueño… <span class="highlight">es mi sueño hecho realidad</span>.✨
+  </p>
+</section>
+
+<!-- 📸 Galería -->
+<section class="gallery">
+  <h2>Nuestros momentos</h2>
+
+  <div class="images">
+    <img src="img/mom1.jpg" alt="Recuerdo 1">
+    <img src="img/mom2.jpg" alt="Recuerdo 2">
+    <img src="img/mom3.jpg" alt="Recuerdo 3">
+    <img src="img/mom4.jpg" alt="Recuerdo 4">
+    <img src="img/mom5.jpg" alt="Recuerdo 5">
+    <img src="img/mom6.jpg" alt="Recuerdo 6">
+    <img src="img/mom7.jpg" alt="Recuerdo 7">
+    <img src="img/mom8.jpg" alt="Recuerdo 8">
+    <img src="img/mom9.jpg" alt="Recuerdo 9">
+    <img src="img/mom10.jpg" alt="Recuerdo 10">
+    <img src="img/mom11.jpg" alt="Recuerdo 11">
+    <img src="img/mom12.jpg" alt="Recuerdo 12">
+    <img src="img/mom13.jpg" alt="Recuerdo 13">
+    <img src="img/mom14.jpg" alt="Recuerdo 14">
+    <img src="img/mom15.jpg" alt="Recuerdo 15">
+    <img src="img/mom16.png" alt="Recuerdo 16">
+    <img src="img/mom17.jpg" alt="Recuerdo 17">
+    <img src="img/mom18.jpg" alt="Recuerdo 18">
+    <img src="img/mom19.jpg" alt="Recuerdo 19">
+
+    <!--Fotos de Valentina--> 
+    <img src="img/valu1.jpg" alt="Valentina 1">
+    <img src="img/valu2.png" alt="Valentina 2">
+    <img src="img/valu3.jpg" alt="Valentina 3">
+    <img src="img/valu4.jpg" alt="Valentina 4">
+    <img src="img/valu5.jpg" alt="Valentina 5">
+    <img src="img/valu6.jpg" alt="Valentina 6">
+    <img src="img/valu7.jpg" alt="Valentina 7">
+    <img src="img/valu8.png" alt="Valentina 8">
+    <img src="img/valu9.png" alt="Valentina 9">
+    <img src="img/valu10.jpg" alt="Valentina 10">
+    <img src="img/valu11.png" alt="Valentina 11">
+    <img src="img/valu12.png" alt="Valentina 12">
+    <img src="img/valu13.jpg" alt="Valentina 13">
+  </div>
+</section>
+
+<section class="letter">
+  <h2>Valentina</h2>
+  <p id="letter-text">
+    No existe un solo día en el que no agradezca tenerte en mi vida.
+    A veces no lo digo lo suficiente, pero cada momento contigo
+    se vuelve especial solo porque eres tú.
+
+    Esta página es apenas un pequeño reflejo de todo lo que siento,
+    de lo mucho que te amo y de lo importante que eres para mí.
+    Si alguien llega a leer esto, quiero que sepa algo muy claro:
+    Valentina es mi lugar seguro, mi alegría diaria,
+    y la persona que siempre voy a elegir.
+
+    No hay nada que no haría por verte sonreír,
+    y no hay futuro en el que no te imagine a mi lado.
+  </p>
+</section>
+
+  <footer>
+    <p>Hecho con amor 💖 por Paolo</p>
+  </footer>
+
+<div id="music-control">
+  <button id="music-btn">🎶</button>
+  <input type="range" id="volume" min="0" max="1" step="0.01" value="0.5">
+</div>
+
+<audio id="music" loop>
+  <source src="music/romantica.mp3" type="audio/mpeg">
+</audio>
+
+<!-- 🌸 Lightbox -->
+<div class="lightbox" id="lightbox">
+  <span class="lightbox-close">&times;</span>
+  <img class="lightbox-img" id="lightbox-img">
+</div>
+
+<script>
+const music = document.getElementById("music");
+const volume = document.getElementById("volume");
+const btn = document.getElementById("music-btn");
+let playing = false;
+music.volume = 0;
+function fadeIn() {
+  let v = 0;
+  const subir = setInterval(() => {
+    if (v < volume.value) {
+      v += 0.01;
+      music.volume = v;
+    } else {
+      clearInterval(subir);
+    }
+  }, 100);
+}
+btn.addEventListener("click", () => {
+  if (!playing) {
+    music.play();
+    fadeIn();
+    btn.textContent = "⏸️";
+  } else {
+    music.pause();
+    btn.textContent = "🎶";
+  }
+  playing = !playing;
+});
+volume.addEventListener("input", () => {
+  music.volume = volume.value;
+});
+</script>
+<script>
+  const petalsContainer = document.querySelector('.petals');
+
+  function createPetal() {
+    const petal = document.createElement('span');
+    petal.classList.add('petal');
+
+    petal.style.left = Math.random() * 100 + 'vw';
+    petal.style.animationDuration = 8 + Math.random() * 5 + 's';
+    petal.style.opacity = Math.random();
+    petal.style.transform = `rotate(${Math.random() * 360}deg)`;
+
+    petalsContainer.appendChild(petal);
+
+    setTimeout(() => {
+      petal.remove();
+    }, 13000);
+  }
+
+  setInterval(createPetal, 500);
+</script>
+<script>
+  const meaning = document.querySelector('.meaning');
+
+  window.addEventListener('scroll', () => {
+    const trigger = window.innerHeight * 0.75;
+    const top = meaning.getBoundingClientRect().top;
+
+    if (top < trigger) {
+      meaning.classList.add('show');
+    }
+  });
+</script>
+<script>
+  const text = `Valentina,
+
+desde que llegaste a mi vida todo empezó a tener sentido.
+No fue algo inmediato,
+fue esa certeza silenciosa de que algo importante estaba ocurriendo.
+
+Como si el destino hablara bajito,
+como si el tiempo ya supiera lo que venía.
+Eso es koi no yokan:
+no amor a primera vista,
+sino la seguridad de que el amor iba a llegar.
+
+Y llegó contigo.
+
+En cada conversación,
+en cada risa,
+en cada momento compartido,
+confirmo que elegirte
+es lo más bonito que me ha pasado.
+
+Gracias por existir,
+por quedarte,
+y por ser mi lugar favorito en el mundo. 💖`;
+
+  const target = document.getElementById('typewriter');
+  let i = 0;
+
+  function typeEffect() {
+    if (i < text.length) {
+      target.textContent += text.charAt(i);
+      i++;
+      setTimeout(typeEffect, 50);
+    }
+  }
+
+  window.addEventListener('scroll', () => {
+    const top = target.getBoundingClientRect().top;
+    if (top < window.innerHeight * 0.8 && target.textContent === '') {
+      typeEffect();
+    }
+  });
+</script>
+<script>
+function unlock() {
+  const pass = document.getElementById('password').value;
+  const text = document.getElementById('secret-text');
+
+  if (pass === '1130') {
+
+    const message = `Valentina,
+
+si estás leyendo esto,
+significa que eres tú.
+La persona para quien fue hecha esta página,
+esta historia,
+y este amor.
+
+No importa cuánto tiempo pase,
+siempre voy a elegirte.
+Siempre. 💖
+Gracias por ser tú,
+y por hacerme tan feliz.
+Te amo con cada parte de mi alma
+Mi niña Consentida. 💖💖`;
+
+    text.innerHTML = '';
+    text.classList.remove('secret-hidden');
+    text.classList.add('secret-visible', 'secret-glow');
+
+    const words = message.split(' ');
+
+    words.forEach((word, index) => {
+      const span = document.createElement('span');
+      span.textContent = word + ' ';
+      span.classList.add('secret-word');
+      span.style.animationDelay = `${index * 0.12}s`;
+      text.appendChild(span);
+    });
+
+  } else {
+    alert('Esa no es la contraseña 💭');
+  }
+}
+</script>
+
+<script>
+const startDate = new Date('2024-11-09');
+const today = new Date();
+
+const diffTime = today - startDate;
+const days = Math.floor(diffTime / (1000 * 60 * 60 * 24));
+
+document.getElementById('counter').textContent =
+  `Llevamos ${days} días compartiendo esta historia`;
+</script>
+<script>
+const hour = new Date().getHours();
+
+if (hour >= 19 || hour <= 6) {
+  document.body.classList.add('night');
+}
+</script>
+<script>
+if (!document.body.classList.contains('night')) {
+  const lightContainer = document.querySelector('.light-particles');
+
+  function createLight() {
+    const light = document.createElement('span');
+    light.classList.add('light');
+
+    light.style.left = Math.random() * 100 + 'vw';
+    light.style.animationDuration = 12 + Math.random() * 10 + 's';
+    light.style.opacity = Math.random() * 0.6 + 0.3;
+    light.style.transform = `scale(${Math.random() * 0.8 + 0.5})`;
+
+    lightContainer.appendChild(light);
+
+    setTimeout(() => {
+      light.remove();
+    }, 22000);
+  }
+
+  setInterval(createLight, 900);
+}
+</script>
+<script>
+if (document.body.classList.contains('night')) {
+  const starsContainer = document.querySelector('.stars');
+
+  function createStar() {
+    const star = document.createElement('span');
+    star.classList.add('star');
+
+    star.style.left = Math.random() * 100 + 'vw';
+    star.style.top = Math.random() * 100 + 'vh';
+
+    const size = Math.random() * 2 + 1;
+    star.style.width = size + 'px';
+    star.style.height = size + 'px';
+
+    star.style.animationDuration =
+      (3 + Math.random() * 3) + 's, ' + (20 + Math.random() * 20) + 's';
+
+    starsContainer.appendChild(star);
+
+    setTimeout(() => star.remove(), 45000);
+  }
+
+  // Densidad suave
+  for (let i = 0; i < 80; i++) createStar();
+  setInterval(createStar, 1200);
+}
+</script>
+<script>
+const footer = document.querySelector('footer');
+
+const footerObserver = new IntersectionObserver(
+  ([entry]) => {
+    if (entry.isIntersecting) {
+      footer.classList.add('show');
+      footerObserver.disconnect(); // solo una vez
+    }
+  },
+  { threshold: 0.2 }
+);
+
+footerObserver.observe(footer);
+</script>
+<script>
+const meaningText = document.getElementById('meaning-text');
+const originalHTML = meaningText.innerHTML;
+let animated = false;
+
+function animateMeaning() {
+  if (animated) return;
+
+  const rect = meaningText.getBoundingClientRect();
+  if (rect.top < window.innerHeight * 0.8) {
+    animated = true;
+
+    // Creamos un contenedor temporal para leer nodos
+    const temp = document.createElement('div');
+    temp.innerHTML = originalHTML;
+
+    meaningText.innerHTML = '';
+    let delay = 0;
+
+    temp.childNodes.forEach(node => {
+      // TEXTO NORMAL
+      if (node.nodeType === Node.TEXT_NODE) {
+        const words = node.textContent.split(/(\s+)/); // conserva espacios
+
+        words.forEach(word => {
+          if (word.trim() === '') {
+            meaningText.appendChild(document.createTextNode(word));
+          } else {
+            const span = document.createElement('span');
+            span.className = 'word';
+            span.textContent = word;
+            span.style.animationDelay = `${delay}s`;
+            delay += 0.08;
+            meaningText.appendChild(span);
+          }
+        });
+      }
+
+      // ETIQUETAS (ej: <strong>)
+      if (node.nodeType === Node.ELEMENT_NODE) {
+        const clone = node.cloneNode(true);
+        clone.innerHTML = '';
+
+        node.textContent.split(/(\s+)/).forEach(word => {
+          if (word.trim() === '') {
+            clone.appendChild(document.createTextNode(word));
+          } else {
+            const span = document.createElement('span');
+            span.className = 'word';
+            span.textContent = word;
+            span.style.animationDelay = `${delay}s`;
+            delay += 0.08;
+            clone.appendChild(span);
+          }
+        });
+
+        meaningText.appendChild(clone);
+      }
+    });
+  }
+}
+
+window.addEventListener('scroll', animateMeaning);
+</script>
+<script>
+const letterText = document.getElementById('letter-text');
+const originalText = letterText.innerText;
+letterText.innerHTML = '';
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      animateLetter();
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.3 });
+
+observer.observe(letterText);
+
+function animateLetter() {
+  let delay = 0;
+
+  originalText.split('').forEach(char => {
+    const span = document.createElement('span');
+
+    if (char === '\n') {
+      letterText.appendChild(document.createElement('br'));
+      return;
+    }
+
+    span.textContent = char === ' ' ? '\u00A0' : char;
+    span.classList.add('letter-char');
+    span.style.animationDelay = `${delay}s`;
+    delay += 0.035;
+
+    letterText.appendChild(span);
+  });
+}
+</script>
+<script>
+const about = document.querySelector('.about');
+
+const aboutObserver = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('show');
+      aboutObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.25 });
+
+aboutObserver.observe(about);
+</script>
+<script>
+const aboutParagraphs = document.querySelectorAll('.about p');
+
+const paragraphObserver = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('show');
+      paragraphObserver.unobserve(entry.target);
+    }
+  });
+}, {
+  threshold: 0.25
+});
+
+aboutParagraphs.forEach(p => paragraphObserver.observe(p));
+</script>
+<script>
+const galleryImages = document.querySelectorAll('.gallery img');
+
+const imageObserver = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('show');
+      imageObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.2 });
+
+galleryImages.forEach(img => imageObserver.observe(img));
+</script>
+<script>
+const images = document.querySelectorAll('.gallery img');
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = document.getElementById('lightbox-img');
+const closeBtn = document.querySelector('.lightbox-close');
+
+images.forEach(img => {
+  img.addEventListener('click', () => {
+    lightbox.classList.add('active');
+    lightboxImg.src = img.src;
+  });
+});
+
+closeBtn.addEventListener('click', () => {
+  lightbox.classList.remove('active');
+});
+
+lightbox.addEventListener('click', (e) => {
+  if (e.target !== lightboxImg) {
+    lightbox.classList.remove('active');
+  }
+});
+</script>
+<script>
+const menuBtn = document.getElementById("menu-btn");
+const sidebar = document.getElementById("sidebar");
+const overlay = document.getElementById("overlay");
+
+const links = document.querySelectorAll(".secret-link");
+const passwordBox = document.getElementById("password-box");
+const unlockBtn = document.getElementById("unlock-btn");
+const passwordInput = document.getElementById("password-input");
+const passwordError = document.getElementById("password-error");
+
+let selectedPage = "";
+
+/* Abrir menú */
+menuBtn.addEventListener("click", () => {
+  sidebar.classList.add("active");
+  overlay.classList.add("active");
+});
+
+/* Cerrar menú */
+overlay.addEventListener("click", () => {
+  sidebar.classList.remove("active");
+  overlay.classList.remove("active");
+  passwordBox.style.display = "none";
+  passwordError.textContent = "";
+});
+
+/* Seleccionar página */
+links.forEach(link => {
+  link.addEventListener("click", () => {
+    selectedPage = link.getAttribute("data-page");
+    passwordBox.style.display = "flex";
+    passwordInput.value = "";
+    passwordError.textContent = "";
+  });
+});
+
+/* Validar contraseña */
+unlockBtn.addEventListener("click", () => {
+  if (passwordInput.value === "1130") {
+  sidebar.classList.add("unlocked");
+  passwordInput.classList.add("password-success");
+
+  setTimeout(() => {
+    window.location.href = selectedPage;
+  }, 900);
+} else {
+    passwordError.textContent = "Contraseña incorrecta 💔";
+  }
+});
+</script>
+<script>
+  const sidebarParticles = document.querySelector(".sidebar-particles");
+
+for (let i = 0; i < 15; i++) {
+  const particle = document.createElement("div");
+  particle.classList.add("sidebar-particle");
+  particle.style.left = Math.random() * 100 + "%";
+  particle.style.animationDuration = (4 + Math.random() * 4) + "s";
+  particle.style.animationDelay = Math.random() * 5 + "s";
+  sidebarParticles.appendChild(particle);
+}
+</script>
+</body>
+</html>

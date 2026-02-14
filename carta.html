@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para ti, Valentina 💌</title>
+  <link rel="stylesheet" href="carta.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+<body>
+<video id="bg-video" autoplay muted loop playsinline>
+  <source src="video/nuestrovideo.mp4" type="video/mp4">
+</video>
+<div class="dark-overlay"></div>
+<div class="petals"></div>
+
+  <!-- 🌙 Botón volver -->
+  <a href="index.html" class="volver">← Volver</a>
+
+  <section class="carta-container">
+    <div class="carta">
+
+      <h1>Para ti, Valentina 💖</h1>
+
+      <p id="carta-texto">
+Hola, mi niña hermosa.
+
+Primero que nada quiero pedirte perdón por no tener el dinero suficiente para darte algo más grande o invitarte a salir a un lugar bonito y caminar tranquilos por ahí. Este 14 de febrero quizá no será como el del año pasado, cuando salimos, paseamos, nos divertimos y tomamos fotitos lindas.
+
+Pero lo más importante es que seguimos juntos, mi amor, y eso es lo que más vale para mí.
+
+Para este año preparé algo diferente. Si te soy sincero, me da un poquito de miedo… miedo de que no te guste, de que esperes algo mejor o de que prefirieras salir a pasear a algún lugar lindo. Pero es lo que puedo darte con todo mi corazón. Preferí hacerte este detalle antes que quedarme de brazos cruzados sin hacer nada por ti.
+
+Sé que sabes muy bien que siempre me ha gustado sorprenderte, incluso cuando no esperas nada jsjsjs.
+Estos días que casi no he dormido también han sido porque estuve preparando algo muy especial para ti, algo que te mostraré este 14 o 15. Para mí significa muchísimo, porque es una forma de usar lo nuevo que he aprendido y expresarlo con todo el amor que te tengo.
+
+Mi niña linda, espero hacerte feliz por siempre.
+Espero sacarte muchísimas risas, darte la paz que necesitas y hacerte sentir segura conmigo. Me esfuerzo cada día en mejorar, en ser el hombre que tú mereces, mi niña consentida.
+
+Valu, te amo demasiado.
+Te amo con cada parte de mí: con mi cuerpo, con mi mente y con mi alma. Y digo con mi alma porque es lo único que nunca podrá morir. Solo con el alma podré amarte incluso cuando ya no esté; por eso mi amor por ti será eterno, mi cariño bonito.
+
+Te tallaste tan profundo dentro de mí que quedaste marcada para siempre, como un tatuaje de tinta invisible que jamás pienso borrar.
+
+Lo único que quiero para siempre en mi mente, mi cuerpo y mi alma eres tú.
+Tú y solamente tú.
+
+Eres todo lo que necesito.
+Eres más que suficiente para mí.
+Eres más de lo que merezco.
+
+Y por eso quiero que siempre te quedes a mi lado, porque contigo siento que puedo ser mejor hombre, mejor persona, mejor hermano, mejor amigo… contigo puedo ser yo mismo.
+
+Si a veces me comporto como niño no es por inmadurez, es porque contigo por primera vez puedo sacar mi lado más travieso, más inocente y más real. Ese niño interior solo tú lo conoces, porque solo tú nos diste la confianza para ser uno solo.
+
+Ahora sé que me enamoré de ti sin darme cuenta de cuándo ni cómo.
+Creo que puedo decir, sin vergüenza alguna, que te amé desde el día uno y te seguiré amando por siempre.
+
+Me enamoré de ti sin buscarlo.
+Solo fue una corazonada que me impulsó a hablarte, y poco a poco fue floreciendo esta relación tan hermosa que tenemos.
+
+Nunca voy a olvidar el día que te pedí que fueras mi novia. Estaba tan nervioso que mirarte a los ojos era difícil, pero no quería perderme ese momento. Quería grabar tu mirada en mi memoria para siempre.
+
+Recuerdo ese picnic en Huiracocha, sentados en el pastito.
+Tus ojitos llenos de lágrimas, tus pupilas dilatadas por la emoción, tu abrazo fuerte cuando terminé de leer lo que te había escrito. Nunca lo voy a olvidar.
+
+Con el tiempo me fui enamorando cada vez más de ti.
+De tu risa, de tus bailecitos espontáneos, de la forma en que me mirabas como si tuviera todo tu amor.
+
+Pero fue cuando te vi vulnerable que supe que te amaba de verdad.
+Cuando vi tu fuerza intentando esconder tus emociones… ahí supe que eras el amor de mi vida.
+
+Me enamoré de tu fortaleza y de tu fragilidad.
+De tu pasión y de tu calma.
+De tu forma de ver la vida y de vivirla.
+
+Me enamoré de ti porque eres tú.
+Porque eres única.
+Porque me haces sentir vivo y feliz.
+
+No sé qué nos depare el futuro, mi cielo, pero sé que quiero vivirlo contigo.
+Quiero ser tu compañero, tu amigo y tu amor.
+Quiero ser quien te haga reír, quien te cuide y quien te ame siempre.
+
+Me enamoré de ti…
+y no hay vuelta atrás.
+
+Y nunca quiero dejar de amarte.
+</p>
+
+      <div class="firma">
+        Con todo mi amor,<br>
+        Paolo 💌
+      </div>
+
+    </div>
+  </section>
+
+<div id="music-control">
+  <button id="music-btn">🎶</button>
+  <input type="range" id="volume" min="0" max="1" step="0.01" value="0.5">
+</div>
+
+<audio id="music" loop>
+  <source src="music/carta.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+const texto = document.getElementById("carta-texto");
+const contenido = texto.innerText.split("\n\n");
+texto.innerText = "";
+
+let bloque = 0;
+let letra = 0;
+
+function escribirBloque() {
+  if (bloque >= contenido.length) {
+    document.querySelector(".firma").style.animationPlayState = "running";
+    return;
+  }
+
+  if (letra < contenido[bloque].length) {
+    texto.innerHTML += contenido[bloque][letra];
+    letra++;
+    setTimeout(escribirBloque, 35);
+  } else {
+    texto.innerHTML += "<br><br>";
+    bloque++;
+    letra = 0;
+    setTimeout(() => {
+      window.scrollTo({ top: document.body.scrollHeight, behavior: "smooth" });
+      escribirBloque();
+    }, 300);
+  }
+}
+
+window.onload = () => {
+  escribirBloque();
+
+  const video = document.getElementById("bg-video");
+  const overlay = document.querySelector(".dark-overlay");
+
+  setTimeout(() => {
+    video.style.opacity = "0.45";
+    overlay.style.background = "rgba(0,0,0,0.55)";
+  }, 1200);
+};
+</script>
+
+<script>
+const petalContainer = document.querySelector(".petals");
+
+function crearPetalo() {
+  const petal = document.createElement("span");
+  petal.className = "petal";
+  petal.style.left = Math.random() * 100 + "vw";
+  petal.style.animationDuration = 8 + Math.random() * 6 + "s";
+  petal.style.opacity = Math.random();
+  petalContainer.appendChild(petal);
+
+  setTimeout(() => petal.remove(), 15000);
+}
+
+const esMovil = window.innerWidth < 768;
+setInterval(crearPetalo, esMovil ? 1100 : 650);
+</script>
+
+<script>
+const music = document.getElementById("music");
+const volume = document.getElementById("volume");
+const btn = document.getElementById("music-btn");
+let playing = false;
+music.volume = 0;
+
+function fadeIn() {
+  let v = 0;
+  const subir = setInterval(() => {
+    if (v < volume.value) {
+      v += 0.01;
+      music.volume = v;
+    } else clearInterval(subir);
+  }, 80);
+}
+
+btn.addEventListener("click", () => {
+  if (!playing) {
+    music.play();
+    fadeIn();
+    btn.textContent = "⏸️";
+  } else {
+    music.pause();
+    btn.textContent = "🎶";
+  }
+  playing = !playing;
+});
+volume.addEventListener("input", () => music.volume = volume.value);
+</script>
+
+<script>
+document.addEventListener("mousemove", e => {
+  const x = (e.clientX - window.innerWidth / 2) / 40;
+  document.querySelectorAll(".petal").forEach(p => {
+    p.style.transform = `translateX(${x}px)`;
+  });
+});
+</script>
+
+</body>
+</html>
