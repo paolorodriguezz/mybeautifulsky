@@ -123,7 +123,7 @@ function escribirBloque() {
   if (letra < contenido[bloque].length) {
     texto.innerHTML += contenido[bloque][letra];
     letra++;
-    setTimeout(escribirBloque, 35);
+    setTimeout(escribirBloque, 70);
   } else {
     texto.innerHTML += "<br><br>";
     bloque++;
@@ -163,7 +163,19 @@ function crearPetalo() {
 }
 
 const esMovil = window.innerWidth < 768;
-setInterval(crearPetalo, esMovil ? 1100 : 650);
+const esDispositivoLento = navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 4;
+
+let intervaloPetalos;
+
+if (esDispositivoLento) {
+  intervaloPetalos = 1800;
+} else if (esMovil) {
+  intervaloPetalos = 1200;
+} else {
+  intervaloPetalos = 700;
+}
+
+setInterval(crearPetalo, intervaloPetalos);
 </script>
 
 <script>

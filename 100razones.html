@@ -198,7 +198,21 @@ function crearPetalo() {
   setTimeout(() => petal.remove(), 15000);
 }
 
-setInterval(crearPetalo, 600);
+const esMovil = window.innerWidth < 768;
+const esDispositivoLento =
+  navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 4;
+
+let intervalo;
+
+if (esDispositivoLento) {
+  intervalo = 1800;   // mucho menos carga
+} else if (esMovil) {
+  intervalo = 1100;   // optimizado móvil normal
+} else {
+  intervalo = 700;    // escritorio fluido
+}
+
+setInterval(crearPetalo, intervalo);
 </script>
 
 </body>

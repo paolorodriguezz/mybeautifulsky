@@ -18,12 +18,13 @@ body {
   background: rgba(255,255,255,0.12);
   padding: 8px 15px;
   border-radius: 20px;
+  z-index: 2000;
 }
 
 .razones-container {
   max-width: 800px;
   background: rgba(255,255,255,0.07);
-  backdrop-filter: blur(20px);
+  backdrop-filter: blur(5px);
   padding: 50px;
   border-radius: 25px;
   box-shadow: 0 0 40px rgba(255,120,170,0.25);
@@ -157,4 +158,27 @@ body {
 .razones-container {
   position: relative;
   z-index: 5;
+}
+
+@media (max-width: 768px) {
+  .razones-container {
+    padding-top: 100px; /* espacio para el botón */
+  }
+  .volver {
+    z-index: 2000; /* aseguramos que quede encima */
+  }
+}
+
+@media (max-width: 768px) {
+  .razones-container {
+    background: rgba(255,255,255,0.05); /* antes 0.07 */
+    backdrop-filter: blur(5px); /* más blur para mantener legibilidad */
+  }
+}
+
+@media (max-width: 768px) {
+  .petal {
+    width: 12px;
+    height: 12px;
+  }
 }
